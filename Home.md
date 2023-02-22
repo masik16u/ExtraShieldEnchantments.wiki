@@ -16,6 +16,6 @@ _Disclaimer: enchantments can't be obtained through the enchanting table due to 
 
 * Call of Heaven - Gives the enemy levitation effect for 4 seconds. Can be found in End City.
 * Lethargy - Gives the enemy slowness 5 for 5 seconds and weakness 1 for 3 seconds. Can be found in Jungle Temple.
-* Secrecy - Gives the player invisibility and speed 2, while the shield is active. Can be bought from a wandering trader for 48 emeralds.
+* Secrecy - Gives the player invisibility and speed 2, while holding the shield. Can be bought from a wandering trader for 48 emeralds.
 
 _Note: Enchants activate when a shield is active and the enemy is close enough. If you've been attacked with an axe enchant won't activate. The shield takes 3 damage for every use, but the chance of taking damage can be lowered by Unbreaking enchantment._
